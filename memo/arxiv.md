@@ -196,3 +196,5 @@
 [*2612.19298*](https://arxiv.org/abs/2612.19298) | **TIC 272090787** | [pdf](https://arxiv.org/pdf/2612.19298) [html](https://arxiv.org/html/2612.19298v1) | [](https://github.com/) | []() | [*2026/1216*](/2026/1216.md)
 [*2612.21336*](https://arxiv.org/abs/2612.21336) | **Odd radio circles** | [pdf](https://arxiv.org/pdf/2612.21336) [html](https://arxiv.org/html/2612.21336v1) | [](https://github.com/) | []() | [*2026/1216*](/2026/1216.md)
 [*2612.22846*](https://arxiv.org/abs/2612.22846) | **“Can we see the end-of-the-world?”** | [pdf](https://arxiv.org/pdf/2612.22846) [html](https://arxiv.org/html/2612.22846v1) | [](https://github.com/) | []() | [*2026/1216*](/2026/1216.md)
+[*2612.23264*](https://arxiv.org/abs/2612.23264) | **Somebody finally counted** | [pdf](https://arxiv.org/pdf/2612.23264) [html](https://arxiv.org/html/2612.23264v1) | [](https://github.com/) | []() | [*2026/1217*](/2026/1217.md)
+[*2612.25143*](https://arxiv.org/abs/2612.25143) | **first strong-lensing mass model from Roman** | [pdf](https://arxiv.org/pdf/2612.25143) [html](https://arxiv.org/html/2612.25143v1) | [](https://github.com/) | []() | [*2026/1217*](/2026/1217.md)
