@@ -176,6 +176,7 @@
 [*2612.08254*](https://arxiv.org/abs/2612.08254) | **A Spanish study** | [pdf](https://arxiv.org/pdf/2612.08254) [html](https://arxiv.org/html/2612.08254v1) | [](https://github.com/) | []() | [*2026/1210*](/2026/1210.md)
 [*2612.08295*](https://arxiv.org/abs/2612.08295) | **Quaoar** | [pdf](https://arxiv.org/pdf/2612.08295) [html](https://arxiv.org/html/2612.08295v1) | [](https://github.com/) | []() | [*2026/1210*](/2026/1210.md)
 [*2612.08307*](https://arxiv.org/abs/2612.08307) | **ALMA's view of NGC 1365** | [pdf](https://arxiv.org/pdf/2612.08307) [html](https://arxiv.org/html/2612.08307v1) | [](https://github.com/) | []() | [*2026/1209*](/2026/1209.md)
+[*2612.09049*](https://arxiv.org/abs/2612.09049) | **the preprint** | [pdf](https://arxiv.org/pdf/2612.09049) [html](https://arxiv.org/html/2612.09049v1) | [](https://github.com/) | []() | [*2026/1220*](/2026/1220.md)
 [*2612.11680*](https://arxiv.org/abs/2612.11680) | **Gaia BH15** | [pdf](https://arxiv.org/pdf/2612.11680) [html](https://arxiv.org/html/2612.11680v1) | [](https://github.com/) | []() | [*2026/1210*](/2026/1210.md)
 [*2612.11828*](https://arxiv.org/abs/2612.11828) | **LCRT** | [pdf](https://arxiv.org/pdf/2612.11828) [html](https://arxiv.org/html/2612.11828v1) | [](https://github.com/) | []() | [*2026/1210*](/2026/1210.md)
 [*2612.12905*](https://arxiv.org/abs/2612.12905) | **ORC J0400-4322** | [pdf](https://arxiv.org/pdf/2612.12905) [html](https://arxiv.org/html/2612.12905v1) | [](https://github.com/) | []() | [*2026/1210*](/2026/1210.md)
